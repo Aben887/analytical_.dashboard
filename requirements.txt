@@ -1,0 +1,34 @@
+# Core
+streamlit
+pandas
+numpy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning & Forecasting
+scikit-learn
+statsmodels
+prophet        # for time-series forecasting
+xgboost        # for advanced predictive models
+
+# Data Handling
+openpyxl       # read/write Excel
+xlrd           # Excel support
+pyarrow        # Parquet/Arrow data
+sqlalchemy     # database connections
+
+# Text & NLP (for customer feedback, sentiment analysis, etc.)
+nltk
+textblob
+transformers   # if you want advanced NLP models
+
+# Business Intelligence style KPIs & Dashboards
+streamlit-aggrid  # interactive tables in Streamlit
+altair            # extra charting option
+
+# Utilities
+python-dateutil
+pytz
